@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateshwari Ceramics | Premium Textiles</title>
+    <style>
+        /* CSS Variables for a warm, premium look */
+        :root {
+            --primary-color: #2C3E50; /* Deep premium blue */
+            --accent-color: #D35400; /* Warm terracotta */
+            --bg-light: #F9F7F5; /* Warm off-white */
+            --text-dark: #333333;
+            --text-light: #666666;
+        }
+
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: #FFFFFF;
+            line-height: 1.6;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #fff;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #A04000;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 5%;
+        }
+
+        /* Hero Section */
+        #home {
+            background-color: var(--bg-light);
+            text-align: center;
+            padding: 100px 5%;
+        }
+
+        #home h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        #home p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* About & Why Us Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .highlight-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        /* Services Section */
+        #services {
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Testimonial */
+        .testimonial {
+            font-style: italic;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        .testimonial p {
+            color: #eee;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Contact Section */
+        #contact {
+            text-align: center;
+        }
+
+        .contact-info {
+            margin-bottom: 40px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* Simplifies nav on mobile, focusing on the Call button */
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            #home h1 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 50px 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo">Mateshwari Ceramics</a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <a href="tel:+918529823332" class="btn">Call Now</a>
+    </nav>
+
+    <section id="home">
+        <h1>Premium Quality Textiles in the Heart of Saphale</h1>
+        <p>Bringing big-city fabric quality to our small town. Experience premium materials, unmatched variety, and the warm, local service you can trust.</p>
+        <a href="#contact" class="btn">Visit Our Shop</a>
+    </section>
+
+    <section id="about">
+        <div class="about-grid">
+            <div>
+                <h2>About Our Business</h2>
+                <p>Located on Kelve Road, Mateshwari Ceramics is a proud local business dedicated to providing the Saphale community with the finest textile options. We believe that you shouldn't have to travel far to find high-quality materials.</p>
+                <p>Whether you are looking for everyday fabrics or something special, our shelves are stocked with premium materials carefully selected for our neighbors.</p>
+            </div>
+            <div class="highlight-box">
+                <h3>Why Choose Us?</h3>
+                <p>Unlike crowded city markets, we offer a peaceful, personalized shopping experience. We know our fabrics inside and out, and we take the time to help you find exactly what you need. <strong>Honest pricing, premium quality, and a focus on local trust.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <div class="testimonial">
+        <p>"I always find exactly what I need here. The fabric quality is excellent, and the owners are incredibly helpful and honest. It's so nice having a premium shop like this right here in Saphale."</p>
+        <p style="margin-top: 15px; font-weight: bold;">— Rajesh M., Local Customer</p>
+    </div>
+
+    <section id="services">
+        <h2>What We Offer</h2>
+        <p>Everything you need, right in your neighborhood.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Premium Textiles</h3>
+                <p>A wide variety of high-quality fabrics and materials suited for all your personal and professional needs.</p>
+            </div>
+            <div class="service-card">
+                <h3>Everyday Materials</h3>
+                <p>Durable, comfortable, and affordable options for daily wear and household use.</p>
+            </div>
+            <div class="service-card">
+                <h3>Local & Reliable</h3>
+                <p>Friendly guidance and expert advice from a team that treats you like family.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Visit Us Today</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> JQFR+58 Saphale, Kelve Road, Palghar, Maharashtra</p>
+            <p><strong>Phone:</strong> +91 85298 23332</p>
+            <br>
+            <a href="tel:+918529823332" class="btn">Call Us: 85298 23332</a>
+            <a href="https://wa.me/918529823332" class="btn">WhatsApp Us</a>
+        </div>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://maps.google.com/maps?q=JQFR%2B58%20Saphale,%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mateshwari Ceramics. Serving Saphale with Pride.</p>
+    </footer>
+
+</body>
+</html>
